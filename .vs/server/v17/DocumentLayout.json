@@ -1,0 +1,197 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USER\\Downloads\\DrawingBotApp\\server\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E201B367-0548-49D0-B427-5D8A8363F175}|server\\server.csproj|c:\\users\\user\\downloads\\drawingbotapp\\server\\server\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E201B367-0548-49D0-B427-5D8A8363F175}|server\\server.csproj|solutionrelative:server\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E201B367-0548-49D0-B427-5D8A8363F175}|server\\server.csproj|c:\\users\\user\\downloads\\drawingbotapp\\server\\server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E201B367-0548-49D0-B427-5D8A8363F175}|server\\server.csproj|solutionrelative:server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E201B367-0548-49D0-B427-5D8A8363F175}|server\\server.csproj|c:\\users\\user\\downloads\\drawingbotapp\\server\\server\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E201B367-0548-49D0-B427-5D8A8363F175}|server\\server.csproj|solutionrelative:server\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E201B367-0548-49D0-B427-5D8A8363F175}|server\\server.csproj|c:\\users\\user\\downloads\\drawingbotapp\\server\\server\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E201B367-0548-49D0-B427-5D8A8363F175}|server\\server.csproj|solutionrelative:server\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E201B367-0548-49D0-B427-5D8A8363F175}|server\\server.csproj|c:\\users\\user\\downloads\\drawingbotapp\\server\\server\\services\\drawingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E201B367-0548-49D0-B427-5D8A8363F175}|server\\server.csproj|solutionrelative:server\\services\\drawingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E201B367-0548-49D0-B427-5D8A8363F175}|server\\server.csproj|c:\\users\\user\\downloads\\drawingbotapp\\server\\server\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E201B367-0548-49D0-B427-5D8A8363F175}|server\\server.csproj|solutionrelative:server\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E201B367-0548-49D0-B427-5D8A8363F175}|server\\server.csproj|c:\\users\\user\\downloads\\drawingbotapp\\server\\server\\models\\drawing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E201B367-0548-49D0-B427-5D8A8363F175}|server\\server.csproj|solutionrelative:server\\models\\drawing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E201B367-0548-49D0-B427-5D8A8363F175}|server\\server.csproj|c:\\users\\user\\downloads\\drawingbotapp\\server\\server\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E201B367-0548-49D0-B427-5D8A8363F175}|server\\server.csproj|solutionrelative:server\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E201B367-0548-49D0-B427-5D8A8363F175}|server\\server.csproj|c:\\users\\user\\downloads\\drawingbotapp\\server\\server\\controllers\\drawingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E201B367-0548-49D0-B427-5D8A8363F175}|server\\server.csproj|solutionrelative:server\\controllers\\drawingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E201B367-0548-49D0-B427-5D8A8363F175}|server\\server.csproj|c:\\users\\user\\downloads\\drawingbotapp\\server\\server\\server.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E201B367-0548-49D0-B427-5D8A8363F175}|server\\server.csproj|solutionrelative:server\\server.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E201B367-0548-49D0-B427-5D8A8363F175}|server\\server.csproj|c:\\users\\user\\downloads\\drawingbotapp\\server\\server\\migrations\\20250806230449_drawing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E201B367-0548-49D0-B427-5D8A8363F175}|server\\server.csproj|solutionrelative:server\\migrations\\20250806230449_drawing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Downloads\\DrawingBotApp\\server\\server\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "server\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\USER\\Downloads\\DrawingBotApp\\server\\server\\Controllers\\UserController.cs",
+              "RelativeToolTip": "server\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T14:57:07.509Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Drawing.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Downloads\\DrawingBotApp\\server\\server\\Models\\Drawing.cs",
+              "RelativeDocumentMoniker": "server\\Models\\Drawing.cs",
+              "ToolTip": "C:\\Users\\USER\\Downloads\\DrawingBotApp\\server\\server\\Models\\Drawing.cs",
+              "RelativeToolTip": "server\\Models\\Drawing.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T13:07:14.886Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Downloads\\DrawingBotApp\\server\\server\\Models\\User.cs",
+              "RelativeDocumentMoniker": "server\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\USER\\Downloads\\DrawingBotApp\\server\\server\\Models\\User.cs",
+              "RelativeToolTip": "server\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T13:06:55.631Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DrawingService.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Downloads\\DrawingBotApp\\server\\server\\Services\\DrawingService.cs",
+              "RelativeDocumentMoniker": "server\\Services\\DrawingService.cs",
+              "ToolTip": "C:\\Users\\USER\\Downloads\\DrawingBotApp\\server\\server\\Services\\DrawingService.cs",
+              "RelativeToolTip": "server\\Services\\DrawingService.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACgAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T14:01:58.653Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Downloads\\DrawingBotApp\\server\\server\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "server\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\USER\\Downloads\\DrawingBotApp\\server\\server\\AppDbContext.cs",
+              "RelativeToolTip": "server\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T13:11:05.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Downloads\\DrawingBotApp\\server\\server\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "server\\Services\\UserService.cs",
+              "ToolTip": "C:\\Users\\USER\\Downloads\\DrawingBotApp\\server\\server\\Services\\UserService.cs",
+              "RelativeToolTip": "server\\Services\\UserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T14:55:54.526Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Downloads\\DrawingBotApp\\server\\server\\Program.cs",
+              "RelativeDocumentMoniker": "server\\Program.cs",
+              "ToolTip": "C:\\Users\\USER\\Downloads\\DrawingBotApp\\server\\server\\Program.cs",
+              "RelativeToolTip": "server\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T13:13:40.083Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\USER\\Downloads\\DrawingBotApp\\server\\server\\appsettings.json",
+              "RelativeDocumentMoniker": "server\\appsettings.json",
+              "ToolTip": "C:\\Users\\USER\\Downloads\\DrawingBotApp\\server\\server\\appsettings.json",
+              "RelativeToolTip": "server\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-06T13:23:41.329Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DrawingController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Downloads\\DrawingBotApp\\server\\server\\Controllers\\DrawingController.cs",
+              "RelativeDocumentMoniker": "server\\Controllers\\DrawingController.cs",
+              "ToolTip": "C:\\Users\\USER\\Downloads\\DrawingBotApp\\server\\server\\Controllers\\DrawingController.cs",
+              "RelativeToolTip": "server\\Controllers\\DrawingController.cs",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAAAHkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T14:06:17.955Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "20250806230449_drawing.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Downloads\\DrawingBotApp\\server\\server\\Migrations\\20250806230449_drawing.cs",
+              "RelativeDocumentMoniker": "server\\Migrations\\20250806230449_drawing.cs",
+              "ToolTip": "C:\\Users\\USER\\Downloads\\DrawingBotApp\\server\\server\\Migrations\\20250806230449_drawing.cs",
+              "RelativeToolTip": "server\\Migrations\\20250806230449_drawing.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T23:04:50.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "server.csproj",
+              "DocumentMoniker": "C:\\Users\\USER\\Downloads\\DrawingBotApp\\server\\server\\server.csproj",
+              "RelativeDocumentMoniker": "server\\server.csproj",
+              "ToolTip": "C:\\Users\\USER\\Downloads\\DrawingBotApp\\server\\server\\server.csproj",
+              "RelativeToolTip": "server\\server.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-06T13:49:03.649Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
